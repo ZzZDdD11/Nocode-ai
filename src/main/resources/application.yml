@@ -1,0 +1,8 @@
+langchain4j:
+  open-ai:
+    chat-model:
+      base-url: 
+
+
+      api-key: 
+      
